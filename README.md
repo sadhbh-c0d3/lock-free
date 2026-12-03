@@ -1,6 +1,6 @@
 # Low-Latency Lock-Free Utilities
 
-A Library of the Lock-Free Solutions in C for Kernel Model Development on Windows:
+A Library of the Lock-Free Solutions in C for Kernel Model Development on Windows and POSIX:
 
  * `lock-free-ring-buffer` - Low Latency Ring Buffer
  * `lock-free-smart-pointer` - Atomic Smart Pointer
